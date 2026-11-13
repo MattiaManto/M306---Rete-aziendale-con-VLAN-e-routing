@@ -1,0 +1,21 @@
+Dispositivo	Indirizzo IP
+Router – rete 10	192.168.10.1
+Router – rete 20	192.168.20.1
+Router – rete 30	192.168.30.1
+Debian Server	192.168.30.20
+PC1	192.168.10.11
+PC2	192.168.10.12
+PC5	192.168.30.11
+PC6	192.168.30.12
+PC3	DHCP
+PC4	DHCP
+
+Sul server Debian avrai:
+Servizio	Indirizzo
+DHCP	192.168.30.20
+DNS	192.168.30.20
+Web	192.168.30.20
+
+Non è un problema utilizzare lo stesso IP: i servizi utilizzano porte di comunicazione differenti.
+
+Attenzione: il tuo router dovrà avere il DHCP Relay (ip helper-address) sull'interfaccia della rete 192.168.20.0/24, perché il server DHCP si trova in un'altra sottorete.
