@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<VMId type="string">52 bc 8f 09 67 2b 32 36-4b 07 ba e5 9d 21 6f 11</VMId>
+<vmxPathName type="string">TinyCore-Local-VMware-9.vmx</vmxPathName></VM><tools-install-info><installError>21000</installError><updateCounter>1</updateCounter></tools-install-info></Foundry>
