@@ -1,0 +1,7 @@
+PC1 -> TinyCore-Local-VMware-12
+PC2 -> TinyCore-Local-VMware-9
+PC3 -> TinyCore-Local-VMware-2
+PC5 -> TinyCore-Local-VMware-10
+PC4 -> TinyCore-Local-VMware-8
+PC6 -> TinyCore-Local-VMware-11
+
